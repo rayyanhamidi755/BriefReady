@@ -1,0 +1,27 @@
+### Health check
+GET http://localhost:8080/actuator/health
+
+### Analyse project request
+POST http://localhost:8080/api/v1/analyze
+Content-Type: application/json
+
+{
+  "projectRequest": "I want a modern e-commerce website for my clothing brand. It should have product listings, payment integration and an admin panel. Make it mobile-friendly and complete it as soon as possible."
+}
+
+### Regenerate client questions (replace currentContent with content from your analysis response)
+POST http://localhost:8080/api/v1/analyze/regenerate
+Content-Type: application/json
+
+{
+  "originalRequest": "I want a modern e-commerce website for my clothing brand.",
+  "section": "CLIENT_QUESTIONS",
+  "currentContent": [
+    {
+      "id": "q1",
+      "question": "Which payment gateway should be used?",
+      "priority": "HIGH"
+    }
+  ],
+  "additionalInstruction": "Make the questions short and easy for a client to answer."
+}

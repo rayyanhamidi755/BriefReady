@@ -1,0 +1,26 @@
+BriefReady/
+├── backend/
+│   ├── pom.xml
+│   └── src/
+│       ├── main/java/com/briefready/backend/
+│       │   ├── client/
+│       │   ├── config/
+│       │   ├── controller/
+│       │   ├── dto/
+│       │   ├── exception/
+│       │   ├── service/
+│       │   └── BackendApplication.java
+│       └── test/
+├── ai-service/
+│   ├── app/
+│   │   ├── api/
+│   │   ├── core/
+│   │   ├── models/
+│   │   └── services/
+│   ├── tests/
+│   ├── requirements.txt
+│   └── run-dev.ps1
+└── docs/
+    ├── AI_SERVICE_CONTRACT.md
+    ├── TROUBLESHOOTING.md
+    └── briefready-api.http

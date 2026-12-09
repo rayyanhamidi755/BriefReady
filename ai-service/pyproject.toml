@@ -1,0 +1,9 @@
+[project]
+name = "briefready-ai-service"
+version = "1.0.0"
+description = "Source-grounded Gemini analysis service for BriefReady"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
